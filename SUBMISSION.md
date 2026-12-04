@@ -2,8 +2,8 @@
 
 **Candidate Name:** Padala Sri Vyshnavi Priyanka Reddy
 **Institution & Roll Identifier:** VIT-AP University | 23BCE8519
-**GitHub Repository Link:** [ADD URL]
-**Target Commit Hash:** [ADD SHA]
+**GitHub Repository Link:** https://github.com/PriyankaReddyPadala/yubi-challenge-priyanka
+**Target Commit Hash:** f472c183e78bba52057ef2ed56748230dccc3347 (all code; the next commit only fills in this header)
 
 ## 1. Problem Definition
 Many bonds trade rarely, so no recent market price exists, yet desks must still mark them. The task is to estimate a fair price **and** state how uncertain that estimate is, with intervals whose stated confidence is actually true (a "90%" interval must contain the real price about 90% of the time).
